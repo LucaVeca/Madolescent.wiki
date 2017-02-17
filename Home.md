@@ -9,7 +9,11 @@ There are links to our social media pages on the bottom of the homepage. There a
 ![](https://github.com/LucaVeca/Madolescent/blob/master/Documentation/Weekly%20Pictures/Week%201.png)
 
 # Week 2
-This week I completed the gallery page. The gallery page contains 10 HD photos as well as links to the rest of the websites pages at the top.
+This week I completed the gallery page. The gallery page contains 10 HD photos as well as links to the rest of the websites pages at the top. May add a carousel to this page. The gallery is designed to showcase current events at the company and showcase clothing drops.
 
 ![](https://github.com/LucaVeca/Madolescent/blob/master/Documentation/Weekly%20Pictures/Week%202.png)
+
+# Week 3
+This week I uploaded our products to the shop page. The shop page is where customers can come and buy the products we sell. Eventually the shop page will allow customers to add items to a cart and checkout. The payments will most likely be through PayPal, however I would like people to be able to buy straight through the site using their credit cards. 
+
 
