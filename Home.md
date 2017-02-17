@@ -16,4 +16,5 @@ This week I completed the gallery page. The gallery page contains 10 HD photos a
 # Week 3
 This week I uploaded our products to the shop page. The shop page is where customers can come and buy the products we sell. Eventually the shop page will allow customers to add items to a cart and checkout. The payments will most likely be through PayPal, however I would like people to be able to buy straight through the site using their credit cards. 
 
+![](https://github.com/LucaVeca/Madolescent/blob/master/Documentation/Weekly%20Pictures/Week%203.jpg?raw=true)
 
