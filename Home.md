@@ -2,19 +2,21 @@
 
 This will be a website for the clothing brand Madolescent created by Isaac Rey and Luca Veca. Our friends Donaji Ochoa and Sean Weber work with us on the brand. 
 
-# Week 1
+# Week 1 2/8
 So far the basic layout is complete with a title, backgrounds, and divs. Each div links to its respective page.
 There are links to our social media pages on the bottom of the homepage. There are photos on the gallery page and background images on the whole site.
 
 ![](https://github.com/LucaVeca/Madolescent/blob/master/Documentation/Weekly%20Pictures/Week%201.png)
 
-# Week 2
+# Week 2 2/15
 This week I completed the gallery page. The gallery page contains 10 HD photos as well as links to the rest of the websites pages at the top. May add a carousel to this page. The gallery is designed to showcase current events at the company and showcase clothing drops.
 
 ![](https://github.com/LucaVeca/Madolescent/blob/master/Documentation/Weekly%20Pictures/Week%202.png)
 
-# Week 3
+# Week 3 2/22
 This week I uploaded our products to the shop page. The shop page is where customers can come and buy the products we sell. Eventually the shop page will allow customers to add items to a cart and checkout. The payments will most likely be through PayPal, however I would like people to be able to buy straight through the site using their credit cards. 
 
 ![](https://github.com/LucaVeca/Madolescent/blob/master/Documentation/Weekly%20Pictures/Week%203.jpg?raw=true)
 
+# Week 4 3/1
+This week I created a layout for the about page and then proceeded to write a bio for each of the Madolescent employees. Over time I would like for the bios to go more in depth to each person and possibly add a few employees in the future. The layout looks decent in my opinion but I would like to add images for each employee or perhaps have only images and have popups with the bios in the when the images are clicked
