@@ -22,3 +22,7 @@ This week I uploaded our products to the shop page. The shop page is where custo
 This week I created a layout for the about page and then proceeded to write a bio for each of the Madolescent employees. Over time I would like for the bios to go more in depth to each person and possibly add a few employees in the future. The layout looks decent in my opinion but I would like to add images for each employee or perhaps have only images and have popups with the bios in the when the images are clicked
 
 ![](https://github.com/LucaVeca/Madolescent/blob/master/Documentation/Weekly%20Pictures/week%204.png?raw=true)
+
+# Week 5 - 3/8
+This week I worked on the look of the buttons on the website. I spent a lot of time trying to find the right animation for each button. I didn't like a lot of the buttons that had intricate animations so in the end I decided to simply change the color when the button is hovered over. The color doesn't change much it just goes from white to a sort of grey. 
+
