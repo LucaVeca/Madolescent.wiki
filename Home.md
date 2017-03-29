@@ -27,3 +27,8 @@ This week I created a layout for the about page and then proceeded to write a bi
 This week I worked on the look of the buttons on the website. I spent a lot of time trying to find the right animation for each button. I didn't like a lot of the buttons that had intricate animations so in the end I decided to simply change the color when the button is hovered over. The color doesn't change much it just goes from white to a sort of grey. 
 
 ![](https://github.com/LucaVeca/Madolescent/blob/master/Documentation/Weekly%20Pictures/week%205.png?raw=true)
+
+# Week 6 - 3/15
+This week I wanted to work on the sound aspect of the website. My end goal is to have music in the background from soundcloud. The music will be from a curated playlist and will constantly be updating. As of now the soundcloud account is linked but I am having trouble getting the audio to actually come out. Eventually the button will look a lot cleaner and the user will be able to skip through songs.
+
+![](https://github.com/LucaVeca/Madolescent/blob/master/Documentation/Weekly%20Pictures/week%206.png?raw=true)
