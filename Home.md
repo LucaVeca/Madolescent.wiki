@@ -41,3 +41,4 @@ This week I wanted to clean up the entire site. What I did was get rid of the ol
 # Week 8 - 3/29
 This week I fixed the background playlist. Originally there was a very large obnoxious and only played sometimes. Now there is a small button with a volume slider, an option to select the time of song, and an option to download the song that is playing. Eventually I want the buttons to look a bit nicer but I like the way they are now.
 
+![](https://github.com/LucaVeca/Madolescent/blob/master/Documentation/Weekly%20Pictures/week%208.png?raw=true)
