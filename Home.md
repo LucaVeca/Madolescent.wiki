@@ -36,7 +36,7 @@ This week I wanted to work on the sound aspect of the website. My end goal is to
 # Week 7 - 3/22
 This week I wanted to clean up the entire site. What I did was get rid of the old background and go with an all black background for a cleaner look. When switching through links there used to be a white screen and a long load time. I minimized the resolution and size on all of the images so that the pages could load faster.
 
-
+![](https://raw.githubusercontent.com/LucaVeca/Madolescent/01ac3e75a29b212e437dfaf9f0e34436b7e1c9d7/Documentation/Weekly%20Pictures/week%207.png)
 
 
 
