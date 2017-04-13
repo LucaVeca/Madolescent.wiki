@@ -32,3 +32,11 @@ This week I worked on the look of the buttons on the website. I spent a lot of t
 This week I wanted to work on the sound aspect of the website. My end goal is to have music in the background from soundcloud. The music will be from a curated playlist and will constantly be updating. As of now the soundcloud account is linked but I am having trouble getting the audio to actually come out. Eventually the button will look a lot cleaner and the user will be able to skip through songs.
 
 ![](https://github.com/LucaVeca/Madolescent/blob/master/Documentation/Weekly%20Pictures/week%206.png?raw=true)
+
+# Week 7 - 3/22
+This week I wanted to clean up the entire site. What I did was get rid of the old background and go with an all black background for a cleaner look. When switching through links there used to be a white screen and a long load time. I minimized the resolution and size on all of the images so that the pages could load faster.
+
+
+
+
+
