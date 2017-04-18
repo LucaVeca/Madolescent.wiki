@@ -49,3 +49,4 @@ This week my plan was to create a hamburger menu for the site. I was a little he
 # Week 10 - 4/19
 This week I wanted to add a map to our about page. The map would consist of store locations or possible future locations. It was really confusing to start up because all of the examples wouldn't run on the software I was using. I then figured out that I had to create my own API for the map to work. Once I got the API it was pretty easy because the map showed up instantly. All I had to do after was find the longitude and latitude of the location I wanted and play with the zoom on the map.
 
+![](https://github.com/LucaVeca/Madolescent/blob/master/Documentation/Weekly%20Pictures/week%209.png?raw=true)
