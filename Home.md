@@ -33,12 +33,19 @@ This week I wanted to work on the sound aspect of the website. My end goal is to
 
 ![](https://github.com/LucaVeca/Madolescent/blob/master/Documentation/Weekly%20Pictures/week%206.png?raw=true)
 
-# Week 7 - 3/22
+# Week 7 - 3/29
 This week I wanted to clean up the entire site. What I did was get rid of the old background and go with an all black background for a cleaner look. When switching through links there used to be a white screen and a long load time. I minimized the resolution and size on all of the images so that the pages could load faster.
 
 ![](https://raw.githubusercontent.com/LucaVeca/Madolescent/01ac3e75a29b212e437dfaf9f0e34436b7e1c9d7/Documentation/Weekly%20Pictures/week%207.png)
 
-# Week 8 - 3/29
+# Week 8 - 4/5
 This week I fixed the background playlist. Originally there was a very large obnoxious and only played sometimes. Now there is a small button with a volume slider, an option to select the time of song, and an option to download the song that is playing. Eventually I want the buttons to look a bit nicer but I like the way they are now.
 
 ![](https://github.com/LucaVeca/Madolescent/blob/master/Documentation/Weekly%20Pictures/week%208.png?raw=true)
+
+# Week 9 - 4/12
+This week my plan was to create a hamburger menu for the site. I was a little hesitant to make it because I liked the way the menu looked as it was> I decided to try it anyway to see which one I liked more. The menu was hard to make because it wasn't implementing properly with the way I had the site laid out. After a while I got a somewhat working menu but it made me realize that I didn't like it as much as I already had. I cleaned up what I already had and left it alone.
+
+# Week 10 - 4/19
+This week I wanted to add a map to our about page. The map would consist of store locations or possible future locations. It was really confusing to start up because all of the examples wouldn't run on the software I was using. I then figured out that I had to create my own API for the map to work. Once I got the API it was pretty easy because the map showed up instantly. All I had to do after was find the longitude and latitude of the location I wanted and play with the zoom on the map.
+
