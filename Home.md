@@ -51,7 +51,7 @@ This week I wanted to add a map to our about page. The map would consist of stor
 
 ![](https://github.com/LucaVeca/Madolescent/blob/master/Documentation/Weekly%20Pictures/week%209.png?raw=true)
 
-#Week 11 - 4/26
+# Week 11 - 4/26
 This week I was planning on creating some kind of login. During the process of making the sign in I decided to simply link our current website that we have with the big cartel back end. So when you click on the store it takes you directly to our big cartel hosted site. Now the users are linked to that site which contains the products.
 
  ![](https://github.com/LucaVeca/Madolescent/blob/master/Documentation/Weekly%20Pictures/week%2011.png?raw=true)
