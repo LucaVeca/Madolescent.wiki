@@ -58,3 +58,5 @@ This week I was planning on creating some kind of login. During the process of m
 
 # Week 12 - 5/3
 This week my plan was to upload products to the webpage. When going to do so I realized that we haven't shot the clothing for the next product drop. The product when uploaded, will work perfectly with their own separate pages complete with descriptions. 
+
+![](https://github.com/LucaVeca/Madolescent/blob/master/Documentation/Weekly%20Pictures/week%2012.png?raw=true)
