@@ -55,3 +55,6 @@ This week I wanted to add a map to our about page. The map would consist of stor
 This week I was planning on creating some kind of login. During the process of making the sign in I decided to simply link our current website that we have with the big cartel back end. So when you click on the store it takes you directly to our big cartel hosted site. Now the users are linked to that site which contains the products.
 
  ![](https://github.com/LucaVeca/Madolescent/blob/master/Documentation/Weekly%20Pictures/week%2011.png?raw=true)
+
+# Week 12 - 5/3
+This week my plan was to upload products to the webpage. When going to do so I realized that we haven't shot the clothing for the next product drop. The product when uploaded, will work perfectly with their own separate pages complete with descriptions. 
